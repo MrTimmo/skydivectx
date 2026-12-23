@@ -1,0 +1,3 @@
+interface:
+  display_name: "skydivectx"
+  short_description: "多个会话共享 Mac 上的 Skydive，按顺序执行并分别回传"
